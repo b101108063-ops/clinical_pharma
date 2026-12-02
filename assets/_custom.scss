@@ -73,3 +73,20 @@ body {
 @media screen and (max-width: 56rem) {
   .markdown table { font-size: .82em; }
 }
+
+// CH101 / CH102 spectrum tables: compact, vertical headers, sticky organism column, colour-coded
+.markdown .spectrum table {
+  font-size: .8em;
+  th, td { min-width: 0; padding: .25em .3em; text-align: center; }
+  th { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; vertical-align: bottom; padding: .5em .25em; }
+  th:first-child, td:first-child {
+    position: sticky; left: 0; z-index: 1;
+    writing-mode: horizontal-tb; transform: none;
+    text-align: left; min-width: 10em; background: #16213e;
+  }
+  th:first-child { background: #0f3460; }
+}
+.sp-y { color: #5fd38d; font-weight: 700; }
+.sp-m { color: #f2c94c; font-weight: 700; }
+.sp-n { color: #6b7280; }
+.sp-s { color: #7fb3ff; font-weight: 700; }
