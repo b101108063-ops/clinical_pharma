@@ -25,13 +25,29 @@
   - CH90：Cnidarian 是水母等刺胞動物，不是海膽
   - CH13：Buclizine 誤標 (Sibutramine)
 
+## 已修正（2026-12 第二輪 PR）
+
+- CH59：整章 OCR 亂碼（OHA 表欄位錯置）依藥理重寫；修正 lispro/glulisine duration、DPP-4i 機轉（分解減少而非分泌減少）、SGLT2i 標題、miglitol 排除途徑；血糖目標表拆成 ADA 2017 / AACE 2013 / 特殊情況三表；加 NICE-SUGAR 警示與現行對照（semaglutide、tirzepatide、SGLT2i 心腎適應症）
+- CH63：全身性類固醇 S/E 亂碼重寫；HPA suppression 判斷條件依 UpToDate 補正
+- CH90：補上解毒劑劑量表（標示為非原書內容）；paraquat 改為「避免常規給氧」；ciguatoxin 為 Na channel 活化劑（非阻斷劑）；Parkland 加現行 2-4 ml 註記
+- CH101：原抗菌範圍表欄位錯位無法還原，已移除並以「重建簡化版」取代（明確標示非原書逐格內容）；劑量表修 pip-tazo 頻率、azithro、TMP-SMX、daptomycin
+- CH21：整章重寫錯誤處（lidocaine「唯一針劑 β-blocker」、esmolol「唯一 IV β-blocker」、Class I QRS「縮短」、adenosine 用於 AF、dronedarone 禁忌、diltiazem/digoxin 劑量、mexiletine 肝病劑量方向）
+- CH20：digoxin 機轉、endothelin 方向、LVEDP、ivabradine BID、quinapril/trandolapril/valsartan/spironolactone 劑量；加 GDMT 四大支柱現行對照
+- CH42：fentanyl「沒有呼吸抑制」、meperidine「少呼吸抑制」、codeine 代謝物、受體表、naltrexone 作用時間、propoxyphene 下市、dextropropoxyphene 誤為止咳
+- CH87：Normosol-R/Plasmalyte 組成；HES 死亡率（6S）與 FDA/EMA 限制
+- CH103：cefixime、ceftibuten、azithromycin、metronidazole、Augmentin 腎功能劑量、tetracycline 年齡
+- CH105：vancomycin 改 AUC 監測註記、digoxin HF 目標濃度、phenytoin 校正公式括號、theophylline 單位錯誤、重複 digoxin 列
+- CH67、CH93：表格錯位（phentermine 列、重複表頭）
+
 ## 待辦（需對照原書 PDF）
 
-- [ ] CH101 抗菌範圍表：多列欄位數不足，+/0/± 可能整列錯位（頁首已加警示）
-- [ ] CH90 解毒劑劑量整欄空白，缺 NAC、naloxone、flumazenil、digoxin Fab 等
+> 原書 PDF 不在 repo 內（PLANNING.md 記載的路徑在 OpenClaw 機器上），以下項目仍需 PDF 才能逐格核對。
+
+- [ ] CH101 原書抗菌範圍表：目前為重建簡化版，如需原書逐格版需對照 p.275–276
+- [ ] CH90 原書解毒劑劑量：目前為補充版，可對照 p.237–242 確認原書是否有其他項目
 - [ ] CH88 營養製劑數值（如 Kabiven PI）與仿單不符
 - [ ] CH08/12/13 等新露出的「參考劑量」欄，疑為翻譯時補充、非原書內容，需逐一核對
-- [ ] CH59 血糖目標表（ADA 2017 / AACE 2013）OCR 錯位，需重排
-- [ ] CH63 下方「全身性類固醇 S/E」部分句子 OCR 亂碼
-- [ ] 時效性：原書約 2013–2017 年資料，CH67 減肥藥缺 GLP-1 RA/tirzepatide、CH59 缺 SGLT2i/GLP-1 RA 新適應症等，可考慮加「現行對照」
-- [ ] 已逐行審閱：CH19、22、60（部分）、63、86、90、106；其餘章節只做過自動檢查（簡體字、表格欄數、標題）
+- [ ] CH59、CH63、CH21、CH42 中標註「OCR 不清，依常識重寫」之處，待對照原書
+- [ ] 時效性：CH67 減肥藥缺 GLP-1 RA (semaglutide)/tirzepatide；其他章節可比照 CH59、CH20 加「現行對照」
+- [ ] 已逐行審閱：CH19、20、21、22、42、59、60（部分）、63、86、87、90、101、103、105、106
+- [ ] 尚未逐行審閱（優先順序建議）：CH45/46 抗生素、CH25 麻醉、CH52/53 化療/標靶、CH99/104 附錄、CH41 NSAID、CH31 抗精神病、其餘章節；CH59 的經驗顯示自動檢查抓不到「欄位數正確但內容錯置」與 OCR 亂碼，需人工逐章看
