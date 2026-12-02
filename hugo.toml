@@ -1,5 +1,6 @@
 baseURL = "https://b101108063-ops.github.io/clinical_pharma/"
 languageCode = "zh-tw"
+defaultContentLanguage = "zh-tw"
 title = "臨床藥理精要"
 theme = "hugo-book"
 enableEmoji = true
@@ -10,11 +11,15 @@ disableFastRender = true
 [markup.goldmark.renderer]
 unsafe = true
 
-[params]
-BookSection = "docs"
-disableBreadcrumb = false
-disableChapterBreadcrumb = true
-BookSearch = true
-BookPublic = true
-BookMenuFormat = "full"
+[markup.tableOfContents]
+startLevel = 2
+endLevel = 3
 
+[params]
+BookTheme = "dark"
+BookSection = "docs"
+BookToC = true
+BookSearch = true
+BookComments = false
+BookDateFormat = "2006-01-02"
+BookPortableLinks = true

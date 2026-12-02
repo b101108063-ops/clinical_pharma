@@ -1,0 +1,75 @@
+// 臨床藥理精要 — site styles (on top of hugo-book dark theme)
+
+:root {
+  --accent: #e94560;
+  --body-background: #1a1a2e;
+  --gray-100: #16213e;
+  --gray-200: #22304f;
+  --gray-500: #8b93a7;
+  --body-font-color: #e3e5ea;
+  --color-link: #7fb3ff;
+  --color-visited-link: #b59cff;
+}
+
+html, body, .book-page, .book-header { background: #1a1a2e; color: #e3e5ea; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  line-height: 1.7;
+}
+
+// Sidebar: section headers stand out, chapters indented
+.book-menu {
+  .book-menu-content { background: #141428; }
+  nav > ul > li > label, nav > ul > li > a { font-weight: 600; color: #fff; }
+  nav ul ul a { font-size: .92em; }
+  a.active { color: var(--accent); font-weight: 600; }
+}
+
+// Headings
+.markdown {
+  h1 { color: #fff; border-bottom: 2px solid var(--accent); padding-bottom: .3em; }
+  h2 { color: #ff8fa3; border-bottom: 1px solid var(--gray-200); padding-bottom: .2em; margin-top: 2em; }
+  h3 { color: #ffc2cc; }
+  strong { color: #fff; }
+
+  // Tables: scroll horizontally instead of squashing columns
+  table {
+    display: block;
+    overflow-x: auto;
+    width: fit-content;
+    max-width: 100%;
+    font-size: .88em;
+    border-collapse: collapse;
+    border-radius: 6px;
+    border: 1px solid var(--gray-200);
+    margin: 1em 0;
+
+    th, td {
+      padding: .45em .7em;
+      border: 1px solid var(--gray-200);
+      vertical-align: top;
+      min-width: 5.5em;
+      line-height: 1.5;
+    }
+    th {
+      background: #0f3460;
+      color: #fff;
+      white-space: nowrap;
+      border-bottom: 2px solid var(--accent);
+    }
+    td:first-child { min-width: 7em; }
+    tr:nth-child(2n) td { background: #1d2745; }
+    tr:hover td { background: #233257; }
+  }
+
+  blockquote { border-left-color: var(--accent); background: var(--gray-100); }
+  code { background: #0f3460; }
+}
+
+// Mobile: keep the hamburger / ToC icons visible on the dark header
+.book-header img, .book-header label img { filter: invert(1); }
+
+@media screen and (max-width: 56rem) {
+  .markdown table { font-size: .82em; }
+}
