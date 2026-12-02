@@ -39,15 +39,28 @@
 - CH105：vancomycin 改 AUC 監測註記、digoxin HF 目標濃度、phenytoin 校正公式括號、theophylline 單位錯誤、重複 digoxin 列
 - CH67、CH93：表格錯位（phentermine 列、重複表頭）
 
-## 待辦（需對照原書 PDF）
+## 已修正（2026-12 第三輪：對照原書 PDF）
 
-> 原書 PDF 不在 repo 內（PLANNING.md 記載的路徑在 OpenClaw 機器上），以下項目仍需 PDF 才能逐格核對。
+原書 PDF 由使用者提供（掃描檔附 OCR 文字層；原書頁碼 = PDF 頁碼 − 12）。檢查方式：
+1. **數值比對**：把每章網站內的數字和原書對應頁的 OCR 文字比對，列出原書找不到的數字（`numcheck.py`），逐一判斷是轉錄錯誤或翻譯時補充的內容，再依現行資料核對。
+2. **覆蓋率比對**：比較每章網站與原書的中文字數，找出內容缺漏的章節。
 
-- [ ] CH101 原書抗菌範圍表：目前為重建簡化版，如需原書逐格版需對照 p.275–276
-- [ ] CH90 原書解毒劑劑量：目前為補充版，可對照 p.237–242 確認原書是否有其他項目
-- [ ] CH88 營養製劑數值（如 Kabiven PI）與仿單不符
-- [ ] CH08/12/13 等新露出的「參考劑量」欄，疑為翻譯時補充、非原書內容，需逐一核對
-- [ ] CH59、CH63、CH21、CH42 中標註「OCR 不清，依常識重寫」之處，待對照原書
-- [ ] 時效性：CH67 減肥藥缺 GLP-1 RA (semaglutide)/tirzepatide；其他章節可比照 CH59、CH20 加「現行對照」
-- [ ] 已逐行審閱：CH19、20、21、22、42、59、60（部分）、63、86、87、90、101、103、105、106
-- [ ] 尚未逐行審閱（優先順序建議）：CH45/46 抗生素、CH25 麻醉、CH52/53 化療/標靶、CH99/104 附錄、CH41 NSAID、CH31 抗精神病、其餘章節；CH59 的經驗顯示自動檢查抓不到「欄位數正確但內容錯置」與 OCR 亂碼，需人工逐章看
+修正內容：
+- CH90：依原書核對並補齊解毒劑劑量（原書另有 citrate/oxalate、TCA、salicylate、β-blocker、CCB、MetHb、dantrolene、BAL、DMSA、deferoxamine 等），以精簡表格整理；生物毒素與台灣毒蛇血清劑量補上
+- CH88：多合一溶液表依原書補 N、Osm、電解質欄；Kabiven/Smofkabiven 為每 1000 mL 數值（先前「與仿單不符」為單位差異）；Harris-Benedict 女性係數 1.8
+- CH99 → CH88：CH99 內誤放的 TPN 表格（電解質、微量元素、胺基酸/脂肪製劑、third space loss）移回 CH88，刪除重複段落
+- CH08/12/13：「參考劑量」欄確認為翻譯時補充（原書無），欄名加註；修正 meclizine、dinoprostone、carbachol 劑量
+- 翻譯時補充的劑量表事實錯誤：CH04 phenylephrine（μg 非 μg/kg）、clonidine 貼片；CH27 tolperisone 適應症；CH53 rituximab、lapatinib；CH98 hemin、cinacalcet；CH100 I-131 甲亢劑量；CH97 chlorhexidine 稀釋倍數；CH83 budesonide 劑量單位、Dulera；CH91 mecobalamin；CH104 clonidine 無 SC 劑型；CH15 pergolide 下市
+- 現行對照：CH35 熱痙攣、CH82 MI 給氧、CH85 GOLD 分級分群與急性發作（含 GOLD 2023 ABE）、CH51 HIV PEP（CDC 2025）
+- 已確認：CH59 原書 lispro 6–8 h、glulisine 1–2.5 h 確實為原書數值（已依仿單更正並註明）
+
+## 待辦
+
+> 原書 PDF：`/mnt/user-data/uploads/_臨床藥理精要.pdf`（需重新上傳到新對話）；`numcheck.py` 在對話工作區，需要時重寫（原理見上）。
+
+- [ ] CH101 抗菌範圍表：原書 p.275–276 為 Sanford 表，OCR 無法辨識，目前維持重建簡化版
+- [ ] 原書橫向表格頁（如 CH59 OHA 表 p.167–170）OCR 為亂碼，數值比對無效，需看圖核對
+- [ ] 覆蓋率偏低、可能有缺漏的章節：CH51（HIV 藥物細節、HCV 治療時機）、CH93、CH33、CH35、CH22、CH19、CH24；CH99 開頭院內飲食處方一覽（p.264）未收錄
+- [ ] 文字內容逐行審閱（數值比對抓不到敘述性錯誤）：CH45/46、CH25、CH52/53、CH104、CH41、CH31 及其餘章節
+- [ ] 時效性：CH67 減肥藥缺 semaglutide/tirzepatide；其他章節可比照 CH59、CH20 加「現行對照」
+- [x] 數值比對已跑完全部 108 章並處理標記項目
