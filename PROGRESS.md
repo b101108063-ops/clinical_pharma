@@ -65,6 +65,17 @@
 - CH41 NSAID：Alzheimer、CV risk、ketoprofen、ketorolac 天數、piroxicam 半衰期、acetaminophen 最大劑量與中毒劑量、propacetamol 頻率
 - CH31 抗精神病：domperidone（非抗精神病藥，現行 max 30 mg/d）、aripiprazole 機轉、parkinsonism/TD 治療（VMAT2 inhibitor）、NMS 體溫與死亡率、PTSD 用 BZD
 
+## 已修正（2026-12 第五輪）
+
+- CH33 抗憂鬱：治療無效定義、monoamine 假說、TCA 不作用於 DA、maprotiline 拼字、doxepin 低劑量、MAOI washout、SSRI 起效時間、fluoxetine 代謝物、trazodone
+- CH35 抗癲癇：carbamazepine 前驗 HLA-B\*1502、lamotrigine 與 valproate、valproate/levetiracetam/gabapentin 機轉、status epilepticus 流程改依 AES 2016/ESETT、懷孕用藥
+- CH17 心絞痛/MI：NTG 降低耗氧、β-blocker 不需因放支架停藥、GP IIb/IIIa、statin、DAPT、↓HR 不含 ACEI、variant angina 用長效 CCB、nitrate 無藥期
+- CH18 利尿劑：原比較表欄位錯置，依藥理重寫；尿中 Ca/Mg 排泄方向
+- CH24 降血脂：statin 強度分級、fibrate 機轉（原書誤寫 PPAR-γ）、gemfibrozil + statin、resin 數值與 TG 上升、fish oil、PCSK9 抗體數值、niacin 現況
+- CH47 抗結核：ethambutol 機轉（原書誤寫為 quinolone）、INH 抑制 CYP、AKuriT 劑量、XDR-TB 新定義、RR/MDR-TB 現行 BPaLM
+- CH48 抗黴菌：echinocandin 對 Cryptococcus 無效、azole 皆抑制 CYP3A4、ketoconazole 口服限縮
+- CH30 未處理（下次重做）
+
 ## 待辦
 
 > 原書 PDF：`/mnt/user-data/uploads/_臨床藥理精要.pdf`（需重新上傳到新對話）；`numcheck.py` 在對話工作區，需要時重寫（原理見上）。
@@ -72,6 +83,6 @@
 - [ ] CH101 抗菌範圍表：原書 p.275–276 為 Sanford 表，OCR 無法辨識，目前維持重建簡化版
 - [ ] 原書橫向表格頁（如 CH59 OHA 表 p.167–170）OCR 為亂碼，數值比對無效，需看圖核對
 - [ ] 覆蓋率偏低、可能有缺漏的章節：CH51（HIV 藥物細節、HCV 治療時機）、CH93、CH33、CH35、CH22、CH19、CH24；CH99 開頭院內飲食處方一覽（p.264）未收錄
-- [ ] 文字內容逐行審閱（數值比對抓不到敘述性錯誤）：CH45/46、CH25、CH52/53、CH104、CH41、CH31 已完成；建議接著 CH30/33/35（精神神經）、CH17/18/24（心臟）、CH47/48/50（感染）、CH54/55、CH76、CH84、CH89，再其餘章節
+- [ ] 文字內容逐行審閱（數值比對抓不到敘述性錯誤）：CH45/46、CH25、CH52/53、CH104、CH41、CH31 已完成；建議接著 CH30、CH50、CH54/55、CH76、CH84、CH89，再其餘章節
 - [ ] 時效性：CH67 減肥藥缺 semaglutide/tirzepatide；其他章節可比照 CH59、CH20 加「現行對照」
 - [x] 數值比對已跑完全部 108 章並處理標記項目
