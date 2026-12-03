@@ -93,6 +93,21 @@
 - CH80 軟便：alvimopan 適應症、methylnaltrexone 劑量、口服磷酸鈉腎病變警示
 - CH81：dornase alfa 拼字；CH82 氧氣：NRM 非高流量系統、HFNC、吸收性肺塌陷機轉、MI 給氧現行
 
+## 已修正（2026-12 第八輪：內分泌、婦產、泌尿）
+
+- CH61 抗甲狀腺：原 OCR 嚴重亂碼，依藥理與 ATA 2016 重寫（thioamide、iodide、放射碘、thyroid storm、myxedema coma）
+- CH62：levothyroxine 有 IV 劑型、liothyronine 描述
+- CH64：trilostane、metyrapone 機轉與副作用；osilodrostat 等現行藥物
+- CH65 性激素：estrogen 凝血作用、flutamide、letrozole 為 PCOS 排卵誘導首選、levonorgestrel 緊急避孕現行用法、megestrol/MPA 錯置
+- CH66 肢端肥大：治療目標單位、pegvisomant 劑量
+- CH68 骨鬆：denosumab 停藥反彈、risedronate 劑型、zoledronate 與 AF、腎功能限制、odanacatib/strontium 停產、romosozumab
+- CH69 避孕：LNG-IUS/植入/陰道環分類、緊急避孕機轉（延後排卵，非干擾著床）、ulipristal、含銅 IUD、漏吃藥現行原則
+- CH70 引產：dinoprostone 頻率、oxytocin 上限、misoprostol 現行角色與禁忌
+- CH71 墮胎：WHO/ACOG 現行 mifepristone + misoprostol 方案、doxycycline 用於手術流產
+- CH72 安胎：nifedipine 為常用第一線、MgSO₄ 主要用於神經保護、PPROM 抗生素、17-OHPC 下市、晚期早產類固醇
+- CH73 泌尿：補 β₃ agonist、anti-M 老人認知風險、duloxetine 適應症
+- CH74：apomorphine、trazodone 機轉、testosterone 與攝護腺癌
+
 ## 待辦
 
 > 原書 PDF：`/mnt/user-data/uploads/_臨床藥理精要.pdf`（需重新上傳到新對話）；`numcheck.py` 在對話工作區，需要時重寫（原理見上）。
@@ -100,6 +115,6 @@
 - [ ] CH101 抗菌範圍表：原書 p.275–276 為 Sanford 表，OCR 無法辨識，目前維持重建簡化版
 - [ ] 原書橫向表格頁（如 CH59 OHA 表 p.167–170）OCR 為亂碼，數值比對無效，需看圖核對
 - [ ] 覆蓋率偏低、可能有缺漏的章節：CH51（HIV 藥物細節、HCV 治療時機）、CH93、CH33、CH35、CH22、CH19、CH24；CH99 開頭院內飲食處方一覽（p.264）未收錄
-- [ ] 文字內容逐行審閱（數值比對抓不到敘述性錯誤）：CH45/46、CH25、CH52/53、CH104、CH41、CH31 已完成；建議接著 CH30、CH76、CH19 外其餘心臟科、CH36–40、CH56–58、CH61–75 內分泌/婦產、CH77–83 腸胃/胸腔，再其餘章節
+- [ ] 文字內容逐行審閱（數值比對抓不到敘述性錯誤）：CH45/46、CH25、CH52/53、CH104、CH41、CH31 已完成；建議接著 CH30、CH01–16（機轉總論）、CH20 外其餘心臟科（CH22–23）、CH26–29、CH32、CH34、CH36–40、CH43–44、CH49、CH56–58、CH60、CH67、CH75、CH85–86、CH91–98，再附錄
 - [ ] 時效性：CH67 減肥藥缺 semaglutide/tirzepatide；其他章節可比照 CH59、CH20 加「現行對照」
 - [x] 數值比對已跑完全部 108 章並處理標記項目
