@@ -84,6 +84,15 @@
 - CH84 氣喘：GINA 不再單用 SABA、theophylline 目標濃度、aminophylline loading、montelukast 神經精神警示
 - CH89 血品與輸血：原空白表格以輸血醫學通則補齊（血品保存與適應症、PLT 閾值、FFP、ABO 相容原則、Hct 公式、TACO/TA-GvHD）；輸血前給藥現行不建議常規使用；hemophilia、vWD、warfarin 處置更新
 
+## 已修正（2026-12 第七輪：腸胃、胸腔）
+
+- CH76 消化性潰瘍：ranitidine 下市、misoprostol 孕婦禁用、H. pylori 現行（Maastricht VI、台灣共識）、潰瘍出血後 aspirin 恢復時機
+- CH77 止瀉：octreotide 短效/LAR 劑量、cholestyramine 單位（g 非 mg）
+- CH78 促蠕動：cisapride 下市、domperidone 現行上限、neostigmine 用於 Ogilvie
+- CH79 其他腸胃：tegaserod 下市史、trimebutine 為 opioid receptor 作用劑、infliximab/adalimumab 劑量錯置、5-ASA prodrug 機轉
+- CH80 軟便：alvimopan 適應症、methylnaltrexone 劑量、口服磷酸鈉腎病變警示
+- CH81：dornase alfa 拼字；CH82 氧氣：NRM 非高流量系統、HFNC、吸收性肺塌陷機轉、MI 給氧現行
+
 ## 待辦
 
 > 原書 PDF：`/mnt/user-data/uploads/_臨床藥理精要.pdf`（需重新上傳到新對話）；`numcheck.py` 在對話工作區，需要時重寫（原理見上）。
