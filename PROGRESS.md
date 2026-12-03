@@ -108,6 +108,15 @@
 - CH73 泌尿：補 β₃ agonist、anti-M 老人認知風險、duloxetine 適應症
 - CH74：apomorphine、trazodone 機轉、testosterone 與攝護腺癌
 
+## 已修正（2026-12 第九輪）
+
+- CH56 EPO：KDIGO Hb 目標、鐵補充、HIF-PH 抑制劑
+- CH57 G-CSF：pegfilgrastim 成人固定 6 mg
+- CH58 TPO：N 端結合 TPO-R（非 EPO-R）、avatrombopag 適應症
+- CH60 低血糖/OHA：15 rule 目標 > 70、AC/PC 定義、CIR 公式、HF/CKD 用藥現行
+- CH67 減肥藥：lorcaserin 下市、semaglutide/tirzepatide 等現行藥物
+- CH75 止吐：ondansetron QT、domperidone/droperidol 警示、olanzapine
+
 ## 待辦
 
 > 原書 PDF：`/mnt/user-data/uploads/_臨床藥理精要.pdf`（需重新上傳到新對話）；`numcheck.py` 在對話工作區，需要時重寫（原理見上）。
@@ -115,6 +124,6 @@
 - [ ] CH101 抗菌範圍表：原書 p.275–276 為 Sanford 表，OCR 無法辨識，目前維持重建簡化版
 - [ ] 原書橫向表格頁（如 CH59 OHA 表 p.167–170）OCR 為亂碼，數值比對無效，需看圖核對
 - [ ] 覆蓋率偏低、可能有缺漏的章節：CH51（HIV 藥物細節、HCV 治療時機）、CH93、CH33、CH35、CH22、CH19、CH24；CH99 開頭院內飲食處方一覽（p.264）未收錄
-- [ ] 文字內容逐行審閱（數值比對抓不到敘述性錯誤）：CH45/46、CH25、CH52/53、CH104、CH41、CH31 已完成；建議接著 CH30、CH01–16（機轉總論）、CH20 外其餘心臟科（CH22–23）、CH26–29、CH32、CH34、CH36–40、CH43–44、CH49、CH56–58、CH60、CH67、CH75、CH85–86、CH91–98，再附錄
+- [ ] 文字內容逐行審閱（數值比對抓不到敘述性錯誤）：CH45/46、CH25、CH52/53、CH104、CH41、CH31 已完成；建議接著 CH30、CH01–16（機轉總論）、CH20 外其餘心臟科（CH22–23）、CH26–29、CH32、CH34、CH36–40、CH43–44、CH49、CH85–86、CH91–98，再附錄
 - [ ] 時效性：CH67 減肥藥缺 semaglutide/tirzepatide；其他章節可比照 CH59、CH20 加「現行對照」
 - [x] 數值比對已跑完全部 108 章並處理標記項目
