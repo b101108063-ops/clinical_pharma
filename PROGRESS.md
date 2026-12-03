@@ -76,6 +76,14 @@
 - CH48 抗黴菌：echinocandin 對 Cryptococcus 無效、azole 皆抑制 CYP3A4、ketoconazole 口服限縮
 - CH30 未處理（下次重做）
 
+## 已修正（2026-12 第六輪）
+
+- CH50 抗原蟲：clotrimazole 不足以治療滴蟲、滴蟲病 CDC 2021 處方、miltefosine 致畸、pentamidine 副作用、spiramycin 頻率、dapsone + TMP 為治療而非預防
+- CH54 免疫抑制劑：tacrolimus 副作用輪廓、mTOR 抑制劑機轉、MMF 抑制 IMP dehydrogenase、lenalidomide 仍致畸、cyclosporine 懷孕
+- CH55 免疫抑制抗體：etanercept 為融合蛋白且對 IBD 無效、Rho(D) 給藥時機、OKT3/alefacept/daclizumab 下市、omalizumab/ustekinumab/guselkumab/brodalumab 適應症、tofacitinib 警示、eculizumab 劑量
+- CH84 氣喘：GINA 不再單用 SABA、theophylline 目標濃度、aminophylline loading、montelukast 神經精神警示
+- CH89 血品與輸血：原空白表格以輸血醫學通則補齊（血品保存與適應症、PLT 閾值、FFP、ABO 相容原則、Hct 公式、TACO/TA-GvHD）；輸血前給藥現行不建議常規使用；hemophilia、vWD、warfarin 處置更新
+
 ## 待辦
 
 > 原書 PDF：`/mnt/user-data/uploads/_臨床藥理精要.pdf`（需重新上傳到新對話）；`numcheck.py` 在對話工作區，需要時重寫（原理見上）。
@@ -83,6 +91,6 @@
 - [ ] CH101 抗菌範圍表：原書 p.275–276 為 Sanford 表，OCR 無法辨識，目前維持重建簡化版
 - [ ] 原書橫向表格頁（如 CH59 OHA 表 p.167–170）OCR 為亂碼，數值比對無效，需看圖核對
 - [ ] 覆蓋率偏低、可能有缺漏的章節：CH51（HIV 藥物細節、HCV 治療時機）、CH93、CH33、CH35、CH22、CH19、CH24；CH99 開頭院內飲食處方一覽（p.264）未收錄
-- [ ] 文字內容逐行審閱（數值比對抓不到敘述性錯誤）：CH45/46、CH25、CH52/53、CH104、CH41、CH31 已完成；建議接著 CH30、CH50、CH54/55、CH76、CH84、CH89，再其餘章節
+- [ ] 文字內容逐行審閱（數值比對抓不到敘述性錯誤）：CH45/46、CH25、CH52/53、CH104、CH41、CH31 已完成；建議接著 CH30、CH76、CH19 外其餘心臟科、CH36–40、CH56–58、CH61–75 內分泌/婦產、CH77–83 腸胃/胸腔，再其餘章節
 - [ ] 時效性：CH67 減肥藥缺 semaglutide/tirzepatide；其他章節可比照 CH59、CH20 加「現行對照」
 - [x] 數值比對已跑完全部 108 章並處理標記項目
