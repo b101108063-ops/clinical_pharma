@@ -54,6 +54,17 @@
 - 現行對照：CH35 熱痙攣、CH82 MI 給氧、CH85 GOLD 分級分群與急性發作（含 GOLD 2023 ABE）、CH51 HIV PEP（CDC 2025）
 - 已確認：CH59 原書 lispro 6–8 h、glulisine 1–2.5 h 確實為原書數值（已依仿單更正並註明）
 
+## 已修正（2026-12 第四輪：逐行審閱）
+
+- CH45 抗生素：probenecid 作用方向、第二代 cephalosporin 欄位錯置（cephamycin 才是抗厭氧）、ceftazidime 對 GNB、oxacephem/NMTT 名單、ceftaroline 範圍、carbapenem 殺不死的菌、vancomycin 輸注速度與 C. difficile 現行治療、fosfomycin 劑量、aztreonam 與 ceftazidime 交叉過敏、streptogramin A/B 對調、linezolid/FQ/daptomycin/nitrofurantoin 副作用
+- CH46 經驗抗生素：UTI 中 nitrofurantoin 對 Pseudomonas 無效、S. saprophyticus、APN 天數、C. difficile 與 PID 現行處方、MDR/XDR/PDR 定義、AmpC/NDM-1、Anti-CRAB（原書 Augmentin 應為 Unasyn）、Anti-ESBL（MERINO）
+- CH25 全身麻醉：isoflurane MAC、N₂O 與 B12、halothane/thiopental 現況、propofol 添加物與作用時間、midazolam 代謝物、dexmedetomidine 單位（μg/kg/h）、etomidate 不輸注、RSI 表 ketamine/etomidate 的 IICP 標籤對調、Sellick maneuver
+- CH52 化療藥：前半 OCR 嚴重亂碼，依藥理重寫為分類精簡表；Mylotarg 年份、CINV 中度致吐分組、olanzapine 現行建議
+- CH53 標靶：抗體命名、FIRE-3、ranibizumab、Prostascint 標的 PSMA、TKI 備註錯置（imatinib/dasatinib/nilotinib）、selumetinib、osimertinib、lapatinib HER2+、pembrolizumab 適應症
+- CH104 手術前後：α₂ agonist、clonidine 貼片、bevacizumab、SGLT2i 停藥
+- CH41 NSAID：Alzheimer、CV risk、ketoprofen、ketorolac 天數、piroxicam 半衰期、acetaminophen 最大劑量與中毒劑量、propacetamol 頻率
+- CH31 抗精神病：domperidone（非抗精神病藥，現行 max 30 mg/d）、aripiprazole 機轉、parkinsonism/TD 治療（VMAT2 inhibitor）、NMS 體溫與死亡率、PTSD 用 BZD
+
 ## 待辦
 
 > 原書 PDF：`/mnt/user-data/uploads/_臨床藥理精要.pdf`（需重新上傳到新對話）；`numcheck.py` 在對話工作區，需要時重寫（原理見上）。
@@ -61,6 +72,6 @@
 - [ ] CH101 抗菌範圍表：原書 p.275–276 為 Sanford 表，OCR 無法辨識，目前維持重建簡化版
 - [ ] 原書橫向表格頁（如 CH59 OHA 表 p.167–170）OCR 為亂碼，數值比對無效，需看圖核對
 - [ ] 覆蓋率偏低、可能有缺漏的章節：CH51（HIV 藥物細節、HCV 治療時機）、CH93、CH33、CH35、CH22、CH19、CH24；CH99 開頭院內飲食處方一覽（p.264）未收錄
-- [ ] 文字內容逐行審閱（數值比對抓不到敘述性錯誤）：CH45/46、CH25、CH52/53、CH104、CH41、CH31 及其餘章節
+- [ ] 文字內容逐行審閱（數值比對抓不到敘述性錯誤）：CH45/46、CH25、CH52/53、CH104、CH41、CH31 已完成；建議接著 CH30/33/35（精神神經）、CH17/18/24（心臟）、CH47/48/50（感染）、CH54/55、CH76、CH84、CH89，再其餘章節
 - [ ] 時效性：CH67 減肥藥缺 semaglutide/tirzepatide；其他章節可比照 CH59、CH20 加「現行對照」
 - [x] 數值比對已跑完全部 108 章並處理標記項目
