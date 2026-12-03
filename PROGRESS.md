@@ -117,6 +117,15 @@
 - CH67 減肥藥：lorcaserin 下市、semaglutide/tirzepatide 等現行藥物
 - CH75 止吐：ondansetron QT、domperidone/droperidol 警示、olanzapine
 
+## 已修正（2026-12 第十輪）
+
+- CH22 抗血栓：aspirin 術前停藥依 CV risk、apixaban/edoxaban 劑量與減量條件、lepirudin/desirudin 停產、中風取栓與 tenecteplase
+- CH23 抗出血：TXA 劑量與 HALT-IT、vitamin K 給藥途徑與起效時間、DDAVP 鼻噴劑量、aprotinin 下市史、PCC 與 DOAC 專一解毒劑、vasopressin、尿毒出血表中 cryoprecipitate 誤標
+- CH26 局麻：ropivacaine 脂溶性、etidocaine 停產、LAST 抽搐首選 BZD、sugammadex 劑量
+- CH27 肌鬆：tizanidine 與 CYP1A2 交互作用、tolperisone 欄位、carisoprodol
+- CH28 中樞興奮劑：amphetamine/MDMA、methylphenidate 機轉、varenicline、5-HT2A 為 Gq、nicotine gum 上限
+- CH29 酒精：thiamine 用法（本章後半與 CH30 重複的鎮靜安眠段落尚未處理）
+
 ## 待辦
 
 > 原書 PDF：`/mnt/user-data/uploads/_臨床藥理精要.pdf`（需重新上傳到新對話）；`numcheck.py` 在對話工作區，需要時重寫（原理見上）。
@@ -124,6 +133,6 @@
 - [ ] CH101 抗菌範圍表：原書 p.275–276 為 Sanford 表，OCR 無法辨識，目前維持重建簡化版
 - [ ] 原書橫向表格頁（如 CH59 OHA 表 p.167–170）OCR 為亂碼，數值比對無效，需看圖核對
 - [ ] 覆蓋率偏低、可能有缺漏的章節：CH51（HIV 藥物細節、HCV 治療時機）、CH93、CH33、CH35、CH22、CH19、CH24；CH99 開頭院內飲食處方一覽（p.264）未收錄
-- [ ] 文字內容逐行審閱（數值比對抓不到敘述性錯誤）：CH45/46、CH25、CH52/53、CH104、CH41、CH31 已完成；建議接著 CH30、CH01–16（機轉總論）、CH20 外其餘心臟科（CH22–23）、CH26–29、CH32、CH34、CH36–40、CH43–44、CH49、CH85–86、CH91–98，再附錄
+- [ ] 文字內容逐行審閱（數值比對抓不到敘述性錯誤）：CH45/46、CH25、CH52/53、CH104、CH41、CH31 已完成；建議接著 CH30、CH01–16（機轉總論）、CH32、CH34、CH36–40、CH43–44、CH49、CH85–86、CH91–98，再附錄
 - [ ] 時效性：CH67 減肥藥缺 semaglutide/tirzepatide；其他章節可比照 CH59、CH20 加「現行對照」
 - [x] 數值比對已跑完全部 108 章並處理標記項目
