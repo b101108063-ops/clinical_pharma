@@ -74,7 +74,6 @@
 - CH24 降血脂：statin 強度分級、fibrate 機轉（原書誤寫 PPAR-γ）、gemfibrozil + statin、resin 數值與 TG 上升、fish oil、PCSK9 抗體數值、niacin 現況
 - CH47 抗結核：ethambutol 機轉（原書誤寫為 quinolone）、INH 抑制 CYP、AKuriT 劑量、XDR-TB 新定義、RR/MDR-TB 現行 BPaLM
 - CH48 抗黴菌：echinocandin 對 Cryptococcus 無效、azole 皆抑制 CYP3A4、ketoconazole 口服限縮
-- CH30 未處理（下次重做）
 
 ## 已修正（2026-12 第六輪）
 
@@ -124,7 +123,18 @@
 - CH26 局麻：ropivacaine 脂溶性、etidocaine 停產、LAST 抽搐首選 BZD、sugammadex 劑量
 - CH27 肌鬆：tizanidine 與 CYP1A2 交互作用、tolperisone 欄位、carisoprodol
 - CH28 中樞興奮劑：amphetamine/MDMA、methylphenidate 機轉、varenicline、5-HT2A 為 Gq、nicotine gum 上限
-- CH29 酒精：thiamine 用法（本章後半與 CH30 重複的鎮靜安眠段落尚未處理）
+- CH29 酒精：thiamine 用法
+
+## 已修正（2026-12 第十一輪：神經精神科收尾）
+
+- CH29 酒精：刪除與 CH30 重複的鎮靜安眠段落（改為連結）；lorazepam 非長效 BZD、acamprosate 劑量（666 mg TID）與腎功能禁忌、naltrexone 禁用於 opioid 使用者、fomepizole 洗腎時 Q4H、洗腎適應症依 EXTRIP 2015、乙二醇補 thiamine/pyridoxine
+- CH30 鎮靜安眠：標題拼字、amobarbital/phenobarbital 欄位、熱性痙攣不需長期預防、BZD 致畸（唇顎裂）與字母分級、BZD + opioid boxed warning、alprazolam 非恐慌症首選、lorazepam 代謝、diazepam/clonazepam 註解對調、flumazenil 誘發抽搐、zolpidem 女性劑量與 complex sleep behavior 警示；補 DORA、失眠現行對照（CBT-I、AASM 2017、Beers）
+- CH32：NMS 體溫 > 38°C、發生時間、死亡率、處置劑量；PTSD BZD 不建議；失智抗精神病藥 boxed warning；akathisia 首選 propranolol；TD 用 VMAT2 inhibitor；area postrema 等拼字
+- CH34 躁鬱：lithium 濃度與交互作用、valproate 為一線且生育年齡女性避免、carbamazepine HLA-B\*1502、lamotrigine 滴定（QD 起，併 valproate 才 QOD）且對躁期無效、olanzapine 單用即可治躁期、ziprasidone 劑量與食物；補 lurasidone 等與 antidepressant 原則
+- CH36 Parkinson：levodopa 禁忌、amantadine livedo reticularis、entacapone 尿色、tolcapone 肝毒性；早期治療不再以年齡區分（MDS 2018、LEAP）；精神症狀處置順序
+- CH37 失智：rivastigmine 貼片劑量、galantamine 為 PAM、donepezil 適用重度、memantine 機轉（glutamate）與劑量；補 lecanemab/donanemab 與 ARIA；BPSD 抗精神病藥 boxed warning、RBD 首選 melatonin
+- CH38 止暈：OCR 亂碼「對 E/Estrogen 產生的症狀」→「對已產生的症狀」；dimenhydrinate 誤標 Vena；betahistine 劑量與 BEMED；flunarizine 劑量與 EPS/憂鬱；補 BPPV 不常規用藥
+- CH39：Dihydroergotoxine 與 Hydergine 為同一藥合併；EMA 2013 麥角衍生物限制；銀杏出血風險、GEM；piracetam 腎功能與 myoclonus 適應症
 
 ## 待辦
 
@@ -133,6 +143,6 @@
 - [ ] CH101 抗菌範圍表：原書 p.275–276 為 Sanford 表，OCR 無法辨識，目前維持重建簡化版
 - [ ] 原書橫向表格頁（如 CH59 OHA 表 p.167–170）OCR 為亂碼，數值比對無效，需看圖核對
 - [ ] 覆蓋率偏低、可能有缺漏的章節：CH51（HIV 藥物細節、HCV 治療時機）、CH93、CH33、CH35、CH22、CH19、CH24；CH99 開頭院內飲食處方一覽（p.264）未收錄
-- [ ] 文字內容逐行審閱（數值比對抓不到敘述性錯誤）：CH45/46、CH25、CH52/53、CH104、CH41、CH31 已完成；建議接著 CH30、CH01–16（機轉總論）、CH32、CH34、CH36–40、CH43–44、CH49、CH85–86、CH91–98，再附錄
+- [ ] 文字內容逐行審閱（數值比對抓不到敘述性錯誤）：CH45/46、CH25、CH52/53、CH104、CH41、CH31 已完成；神經精神科（CH30–39）已全部完成；建議接著 CH01–16（機轉總論）、CH40、CH43–44、CH49、CH85–86、CH91–98，再附錄
 - [ ] 時效性：CH67 減肥藥缺 semaglutide/tirzepatide；其他章節可比照 CH59、CH20 加「現行對照」
 - [x] 數值比對已跑完全部 108 章並處理標記項目
